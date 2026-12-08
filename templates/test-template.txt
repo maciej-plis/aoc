@@ -23,7 +23,7 @@ internal class Day${day}Test {
     fun part1_testInput() {
         val input = readAocInputFile(${year}, ${day}, "part-1-test").readText()
 
-        val output = day${day}.solvePart1(input)
+        val output = day${day}.solvePart1(input.trim())
 
         assertEquals(-1, output)
     }
@@ -32,7 +32,7 @@ internal class Day${day}Test {
     fun part1_fullInput() {
         val input = readAocInputFile(${year}, ${day}, "full").readText()
 
-        val output = day${day}.solvePart1(input)
+        val output = day${day}.solvePart1(input.trim())
 
         assertEquals(-1, output)
     }
@@ -41,7 +41,7 @@ internal class Day${day}Test {
     fun part2_testInput() {
         val input = readAocInputFile(${year}, ${day}, "part-2-test").readText()
 
-        val output = day${day}.solvePart2(input)
+        val output = day${day}.solvePart2(input.trim())
 
         assertEquals(-1, output)
     }
@@ -50,7 +50,7 @@ internal class Day${day}Test {
     fun part2_fullInput() {
         val input = readAocInputFile(${year}, ${day}, "full").readText()
 
-        val output = day${day}.solvePart2(input)
+        val output = day${day}.solvePart2(input.trim())
 
         assertEquals(-1, output)
     }
